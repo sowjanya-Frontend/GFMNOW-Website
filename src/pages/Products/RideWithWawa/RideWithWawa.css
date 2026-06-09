@@ -1,0 +1,89 @@
+/* HERO */
+.page-header {
+    background: linear-gradient(135deg, var(--primary-color), #0f172a);
+    padding: 70px 0;
+    text-align: center;
+    color: #fff;
+}
+
+.page-header h1 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* INTRO */
+.ridewawa-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+
+.ridewawa-img {
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.ridewawa-section p {
+    color: var(--text-light);
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+/* FEATURES (same OLD STYLE as Food Market) */
+.features-section {
+    background: #f8fafc;
+}
+
+.feature-item {
+    background: #fff;
+    padding: 25px;
+    border-radius: 14px;
+    text-align: center;
+
+    border: 1px solid #eee;
+
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.feature-item:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary-color);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+.feature-item h4 {
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--secondary-color);
+}
+
+.feature-item p {
+    color: var(--text-light);
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: "";
+    width: 70px;
+    height: 4px;
+    background: var(--primary-color);
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px;
+}

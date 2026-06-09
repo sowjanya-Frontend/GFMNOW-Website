@@ -1,0 +1,99 @@
+.topbar {
+    background: linear-gradient(90deg,
+            var(--primary-color),
+            #16a34a);
+
+    color: #fff;
+
+    font-size: 16px;
+    position: relative;
+    z-index: 1031;
+}
+
+.topbar .custom-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 46px;
+    gap: 20px;
+}
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+.topbar-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #fff;
+}
+
+.topbar-item svg {
+    font-size: 16px;
+    opacity: 0.95;
+}
+
+.topbar-item a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.topbar-item a:hover {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.topbar-social {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.topbar-social a {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    color: #fff;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.topbar-social a:hover {
+    background: #fff;
+    color: var(--primary-color);
+
+    transform: translateY(-2px);
+}
+
+@media (max-width: 1200px) {
+    .topbar-left {
+        gap: 15px;
+    }
+
+    .topbar-item span,
+    .topbar-item a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 992px) {
+    .topbar {
+        display: none;
+    }
+}

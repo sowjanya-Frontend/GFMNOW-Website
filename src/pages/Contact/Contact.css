@@ -1,0 +1,465 @@
+/* =========================
+   HERO
+========================= */
+
+.contact-hero {
+    background: linear-gradient(135deg, var(--primary-color), #0f172a);
+    padding: 80px 0;
+    text-align: center;
+    color: #fff;
+}
+
+.contact-hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    animation: heroFade 1.2s ease;
+}
+
+@keyframes heroFade {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   INFO SECTION
+========================= */
+
+.contact-info-section {
+    background: #fff;
+}
+
+/* =========================
+   INFO CARDS
+========================= */
+
+.info-card {
+    background: #fff;
+    padding: 35px 25px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    position: relative;
+    overflow: hidden;
+
+    border: 1px solid #e5e7eb;
+
+    transition: all .4s ease;
+
+    height: 100%;
+}
+
+.info-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .08);
+}
+
+/* Moving top line */
+
+.info-card::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    padding: 2px;
+
+    border-radius: 18px;
+
+    background: linear-gradient(90deg,
+            transparent,
+            var(--primary-color),
+            transparent);
+
+    background-size: 300% 300%;
+
+    animation: borderMove 5s linear infinite;
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+}
+
+.info-card h5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 1.3rem;
+    font-weight: 700;
+
+    color: var(--secondary-color);
+
+    margin-bottom: 18px;
+}
+
+.info-card svg {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+}
+
+.info-card p {
+    color: var(--text-light);
+
+    font-size: 1rem;
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+/* =========================
+   CONTACT MAIN
+========================= */
+
+.contact-main {
+    background: #f8fafc;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-main::before {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    background: rgba(34, 197, 94, .05);
+
+    border-radius: 50%;
+
+    top: -120px;
+    right: -120px;
+}
+
+.contact-main::after {
+    content: "";
+
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    background: rgba(15, 23, 42, .04);
+
+    border-radius: 50%;
+
+    bottom: -100px;
+    left: -100px;
+}
+
+/* =========================
+   LEFT CONTENT
+========================= */
+
+.contact-text {
+    position: relative;
+    z-index: 2;
+}
+
+.contact-text h2 {
+    font-size: 2.3rem;
+    font-weight: 800;
+
+    color: var(--secondary-color);
+
+    margin-bottom: 20px;
+}
+
+.contact-text p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+
+    color: var(--text-light);
+}
+
+/* =========================
+   FORM
+========================= */
+
+.contact-form {
+    background: #fff;
+
+    padding: 35px;
+
+    border-radius: 18px;
+
+    border: 1px solid #e5e7eb;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .04);
+
+    position: relative;
+    z-index: 2;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+
+    padding: 14px 18px;
+
+    margin-bottom: 18px;
+
+    border: 1px solid #dbe3ea;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 1rem;
+
+    transition: .3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--primary-color);
+
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, .12);
+}
+
+.contact-form button {
+    background: var(--primary-color);
+
+    color: #fff;
+
+    border: none;
+
+    padding: 14px 30px;
+
+    border-radius: 10px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.contact-form button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+}
+
+/* =========================
+   MAP
+========================= */
+
+.map-section {
+    overflow: hidden;
+}
+
+.map-section iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+
+    transition: transform .8s ease;
+}
+
+.map-section:hover iframe {
+    transform: scale(1.02);
+}
+
+/* =========================
+   LIVE ANIMATIONS
+========================= */
+
+@keyframes floatingCard {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes glowLine {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        left: -150%;
+    }
+
+    100% {
+        left: 180%;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .contact-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .contact-text h2 {
+        font-size: 1.9rem;
+    }
+
+    .contact-form {
+        padding: 25px;
+    }
+
+    .map-section iframe {
+        height: 350px;
+    }
+}
+
+@keyframes borderMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+.info-card:nth-child(2) svg {
+    animation: phoneRing 2s infinite;
+}
+
+@keyframes phoneRing {
+
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    10% {
+        transform: rotate(15deg);
+    }
+
+    20% {
+        transform: rotate(-15deg);
+    }
+
+    30% {
+        transform: rotate(15deg);
+    }
+
+    40% {
+        transform: rotate(0deg);
+    }
+}
+
+.info-card:nth-child(3) svg {
+    animation: emailFloat 3s ease-in-out infinite;
+}
+
+@keyframes emailFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.info-card:nth-child(1) svg {
+    animation: locationPulse 2s infinite;
+}
+
+@keyframes locationPulse {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.contact-form {
+    animation: formSlide 1s ease;
+}
+
+@keyframes formSlide {
+    from {
+        opacity: 0;
+        transform: translateX(80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.contact-text h2 {
+    position: relative;
+    display: inline-block;
+}
+
+.contact-text h2::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -8px;
+
+    width: 0;
+    height: 4px;
+
+    background: var(--primary-color);
+
+    animation: lineGrow 1.5s forwards;
+}
+
+@keyframes lineGrow {
+    to {
+        width: 100%;
+    }
+}
+
+.map-section iframe {
+    transition: transform 1s ease;
+}
+
+.map-section:hover iframe {
+    transform: scale(1.03);
+}

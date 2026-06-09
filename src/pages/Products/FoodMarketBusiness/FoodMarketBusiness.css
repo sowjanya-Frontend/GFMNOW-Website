@@ -1,0 +1,60 @@
+.food-market-section {
+    background: #fff;
+}
+
+.food-market-img {
+    width: 100%;
+    border-radius: 16px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.food-market-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+
+    color: var(--secondary-color);
+
+    margin-bottom: 20px;
+}
+
+.food-market-section p {
+    color: var(--text-light);
+    line-height: 1.9;
+}
+
+/* FEATURES */
+
+.features-section {
+    background: #f8fafc;
+}
+
+.feature-item {
+    padding: 25px;
+
+    background: #fff;
+
+    border-left: 4px solid var(--primary-color);
+
+    border-radius: 12px;
+
+    height: 100%;
+
+    transition: 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateX(6px);
+}
+
+.feature-item h4 {
+    font-weight: 700;
+    margin-bottom: 10px;
+
+    color: var(--secondary-color);
+}
+
+.feature-item p {
+    color: var(--text-light);
+    margin-bottom: 0;
+}

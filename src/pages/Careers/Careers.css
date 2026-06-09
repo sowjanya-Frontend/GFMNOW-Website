@@ -1,0 +1,403 @@
+/* =========================
+   HERO
+========================= */
+
+.page-header {
+    background: linear-gradient(135deg, var(--primary-color), #0f172a);
+    padding: 80px 0;
+    text-align: center;
+    color: #fff;
+}
+
+.page-header h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--secondary-color);
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: var(--primary-color);
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 20px;
+}
+
+/* =========================
+   INTRO SECTION
+========================= */
+
+.intro-modern {
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    position: relative;
+    overflow: hidden;
+    padding: 90px 0;
+}
+
+.intro-modern::before,
+.intro-modern::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+}
+
+.intro-modern::before {
+    width: 280px;
+    height: 280px;
+    background: rgba(34, 197, 94, .08);
+    top: -120px;
+    left: -120px;
+}
+
+.intro-modern::after {
+    width: 300px;
+    height: 300px;
+    background: rgba(15, 23, 42, .05);
+    bottom: -150px;
+    right: -150px;
+}
+
+.intro-modern .section-text {
+    max-width: 900px;
+    margin: 25px auto 0;
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: var(--text-light);
+}
+
+/* =========================
+   CAREER HEADING (FIXED + CLEAN)
+========================= */
+
+.career-heading {
+    font-size: 3rem;
+    font-weight: 800;
+    text-align: center;
+    white-space: nowrap;
+    margin-bottom: 25px;
+    color: var(--secondary-color);
+}
+
+.career-heading span {
+    display: inline-block;
+}
+
+/* OPTIONAL: continuous motion version (if enabled) */
+.career-part-1 {
+    animation: slideLeft 5s ease-in-out infinite;
+}
+
+.career-part-2 {
+    animation: slideUp 5s ease-in-out infinite;
+}
+
+.career-part-3 {
+    animation: slideRight 5s ease-in-out infinite;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes slideLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+
+    20% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+}
+
+@keyframes slideRight {
+    0% {
+        opacity: 0;
+        transform: translateX(80px);
+    }
+
+    20% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateX(80px);
+    }
+}
+
+@keyframes slideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    20% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+}
+
+/* =========================
+   WHY JOIN US SECTION
+========================= */
+
+.why-modern {
+    background: #f8fafc;
+    position: relative;
+    overflow: hidden;
+}
+
+.why-modern::before,
+.why-modern::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+}
+
+.why-modern::before {
+    width: 300px;
+    height: 300px;
+    background: rgba(34, 197, 94, .05);
+    top: -120px;
+    right: -120px;
+}
+
+.why-modern::after {
+    width: 250px;
+    height: 250px;
+    background: rgba(15, 23, 42, .04);
+    bottom: -120px;
+    left: -120px;
+}
+
+/* =========================
+   CAREER CARDS
+========================= */
+
+.career-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    position: relative;
+    overflow: hidden;
+    animation: floatingCard 4s ease-in-out infinite;
+    transition: all .4s ease;
+}
+
+.career-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+    animation: glowLine 3s linear infinite;
+}
+
+.career-card::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -150%;
+    width: 50%;
+    height: 200%;
+    background: rgba(255, 255, 255, .2);
+    transform: rotate(25deg);
+    animation: shimmer 8s linear infinite;
+}
+
+.career-card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .08),
+        0 0 30px rgba(34, 197, 94, .15);
+}
+
+.career-card h4 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--secondary-color);
+}
+
+.career-card p {
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* delays */
+.delay-1 {
+    animation-delay: 0s;
+}
+
+.delay-2 {
+    animation-delay: .8s;
+}
+
+.delay-3 {
+    animation-delay: 1.6s;
+}
+
+.delay-4 {
+    animation-delay: 2.4s;
+}
+
+/* floating */
+@keyframes floatingCard {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes glowLine {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        left: -150%;
+    }
+
+    100% {
+        left: 180%;
+    }
+}
+
+/* =========================
+   JOB CARDS
+========================= */
+
+.openings {
+    background: #fff;
+}
+
+.job-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 30px;
+    border: 1px solid #e5e7eb;
+    height: 100%;
+    transition: all .4s ease;
+}
+
+.job-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .08);
+    border-color: var(--primary-color);
+}
+
+.job-card h4 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.job-card p {
+    color: var(--text-light);
+    margin-bottom: 8px;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.apply-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+.apply-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .career-heading {
+        font-size: 2rem;
+        white-space: normal;
+        line-height: 1.3;
+    }
+
+    .page-header h1 {
+        font-size: 2.2rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+}

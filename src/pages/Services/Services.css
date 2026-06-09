@@ -1,0 +1,316 @@
+/* =========================
+   GRID
+========================= */
+
+.services-grid-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+@media (max-width: 992px) {
+    .services-grid-layout {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================
+   FLOATING TRAVEL MOTION
+========================= */
+
+.float-card {
+    position: relative;
+    animation: travelX 10s ease-in-out infinite;
+    will-change: transform;
+}
+
+/* DIFFERENT TIMING FOR EACH CARD */
+.float-0 {
+    animation-duration: 9s;
+}
+
+.float-1 {
+    animation-duration: 11s;
+}
+
+.float-2 {
+    animation-duration: 13s;
+}
+
+.float-3 {
+    animation-duration: 10.5s;
+}
+
+/* =========================
+   MAIN LEFT ↔ RIGHT TRAVEL
+========================= */
+
+@keyframes travelX {
+    0% {
+        transform: translateX(0) translateY(0) scale(1);
+    }
+
+    25% {
+        transform: translateX(30px) translateY(-5px) scale(1.02);
+    }
+
+    50% {
+        transform: translateX(-25px) translateY(8px) scale(0.98);
+    }
+
+    75% {
+        transform: translateX(15px) translateY(-4px) scale(1.01);
+    }
+
+    100% {
+        transform: translateX(0) translateY(0) scale(1);
+    }
+}
+
+/* =========================
+   OPTIONAL DEPTH EFFECT
+========================= */
+
+.float-card:hover {
+    transform: scale(1.05) !important;
+    z-index: 10;
+    transition: 0.3s ease;
+}
+
+/* ICON PULSE */
+.icon-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(34, 197, 94, 0.12);
+    color: #16a34a;
+
+    animation: pulse 3s infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+}
+
+/* =========================
+   LIVE DETAIL PANEL
+========================= */
+
+.services-live {
+    background: #f8fafc;
+}
+
+.live-panel {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+
+    animation: fadeSlide 0.6s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* smooth transition */
+.fade-slide {
+    animation: fadeSlide 0.6s ease;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* LIVE GREEN PULSE INDICATOR */
+.live-indicator {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+
+    background: #16a34a;
+    box-shadow: 0 0 10px #16a34a;
+
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+}
+
+/* TAG */
+.tag {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(34, 197, 94, 0.12);
+    color: #16a34a;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+/* POINTS */
+.points {
+    margin-top: 12px;
+}
+
+.points div {
+    margin-bottom: 6px;
+}
+
+
+/* =========================
+   SERVICE ROW LAYOUT FIX
+========================= */
+
+.service-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    background: #fff;
+    padding: 40px;
+
+    border-radius: 22px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+
+    overflow: hidden;
+}
+
+/* reverse layout */
+.service-row.reverse {
+    flex-direction: row-reverse;
+}
+
+/* =========================
+   TEXT SIDE
+========================= */
+
+.service-content {
+    flex: 1;
+}
+
+/* =========================
+   RIGHT VISUAL ICON AREA
+========================= */
+
+.service-visual {
+    flex: 0 0 220px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+/* BIG ICON */
+.big-icon {
+    font-size: 7rem;
+    /* BIG SIZE AS YOU WANTED */
+    color: rgba(22, 163, 74, 0.15);
+
+    position: relative;
+
+    animation: floatIcon 5s ease-in-out infinite;
+}
+
+/* soft glow background behind icon */
+.service-visual::before {
+    content: "";
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(circle,
+            rgba(34, 197, 94, 0.18),
+            transparent 70%);
+
+    animation: glowPulse 4s infinite ease-in-out;
+}
+
+/* FLOAT */
+@keyframes floatIcon {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* GLOW */
+@keyframes glowPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+
+    50% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+    .service-row {
+        flex-direction: column !important;
+        text-align: center;
+    }
+
+    .service-visual {
+        margin-top: 20px;
+    }
+
+    .big-icon {
+        font-size: 5rem;
+    }
+}

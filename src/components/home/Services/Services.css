@@ -1,0 +1,266 @@
+/* =========================
+   GLOBAL GREEN THEME
+========================= */
+
+:root {
+    --primary-green: #16a34a;
+    --secondary-green: #22c55e;
+    --soft-green: rgba(34, 197, 94, 0.15);
+    --text-dark: #0f172a;
+    --text-light: #64748b;
+}
+
+/* =========================
+   SECTION BACKGROUND
+========================= */
+
+.services-section {
+    position: relative;
+    padding: 30px 0;
+    background: #f7faf7;
+    overflow: hidden;
+}
+
+/* animated glowing orbs (continuous motion) */
+.bg-orbs {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+.bg-orbs::before,
+.bg-orbs::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.35;
+    animation: floatMove 12s ease-in-out infinite;
+}
+
+.bg-orbs::before {
+    background: var(--soft-green);
+    top: -120px;
+    left: -100px;
+}
+
+.bg-orbs::after {
+    background: rgba(34, 197, 94, 0.12);
+    bottom: -150px;
+    right: -120px;
+    animation-delay: 3s;
+}
+
+@keyframes floatMove {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(80px, 60px) scale(1.1);
+    }
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.services-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    position: relative;
+    display: inline-block;
+}
+
+.services-title::after {
+    content: "";
+    width: 90px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-green), var(--secondary-green));
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -14px;
+    border-radius: 20px;
+    animation: underlinePulse 2.5s infinite ease-in-out;
+}
+
+@keyframes underlinePulse {
+
+    0%,
+    100% {
+        width: 70px;
+        opacity: 0.7;
+    }
+
+    50% {
+        width: 110px;
+        opacity: 1;
+    }
+}
+
+.services-subtitle {
+    max-width: 720px;
+    margin: 20px auto 0;
+    color: var(--text-light);
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+/* =========================
+   FLOATING GRID
+========================= */
+
+.float-card {
+    animation: floatCard 6s ease-in-out infinite;
+}
+
+.float-card:nth-child(even) {
+    animation-delay: 1.5s;
+}
+
+@keyframes floatCard {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* =========================
+   SERVICE CARD
+========================= */
+
+.service-card {
+    position: relative;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 34px;
+    text-align: center;
+    height: 100%;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+
+    transition: all 0.35s ease;
+    overflow: hidden;
+}
+
+/* soft green glow layer */
+.service-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top, rgba(34, 197, 94, 0.12), transparent 60%);
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.service-card:hover::before {
+    opacity: 1;
+}
+
+/* continuous subtle breathing glow */
+.card-glow {
+    position: absolute;
+    inset: 0;
+    border-radius: 18px;
+    box-shadow: 0 0 0 rgba(34, 197, 94, 0);
+    animation: glowPulse 4s infinite ease-in-out;
+    pointer-events: none;
+}
+
+@keyframes glowPulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 rgba(34, 197, 94, 0);
+    }
+
+    50% {
+        box-shadow: 0 0 25px rgba(34, 197, 94, 0.25);
+    }
+}
+
+.service-card:hover {
+    transform: translateY(-12px) scale(1.02);
+}
+
+/* =========================
+   ICONS (LIVE PULSE)
+========================= */
+
+.service-icon {
+    font-size: 2.9rem;
+    color: var(--primary-green);
+    margin-bottom: 18px;
+
+    animation: iconPulse 3s infinite ease-in-out;
+}
+
+@keyframes iconPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 0 rgba(34, 197, 94, 0));
+    }
+
+    50% {
+        transform: scale(1.08);
+        filter: drop-shadow(0 0 10px rgba(34, 197, 94, 0.4));
+    }
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.service-card h5 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--text-light);
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+    .services-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .services-section {
+        padding: 20px 0;
+    }
+
+    .service-card {
+        padding: 26px;
+    }
+}
